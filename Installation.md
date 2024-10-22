@@ -1,1 +1,99 @@
-Coming Soon...
+## Installation Instructions
+
+The app is available for Windows and Linux. One was unable to port the app to Android since Qt Webengine is still not available for Android. Qt Webview is deprecated. To see all available installation files, check [DAWN Public Archives](https://archive.pcland.co.in/DAWN/Projects/wikiLYNX). All project files from DAWN are hosted here.
+
+### Windows
+
+wikiLYNX Browser is available as an installation for Windows 10 and above. Download the online installer from [here](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikiLYNX_win_installer_amd64.exe). You can update wikiLYNX using the MaintenanceTool from Start Menu.
+
+| Platform                                                                                                                 | Availability | System Architecture |
+| -------------------------------------------------------------------------------------------------------------------------|------------- | --------------------|
+| [Windows 10/11](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikiLYNX_win_installer_amd64.exe) |      ☑️      |  amd64              |
+| Windows 8.1                                                                                                              |      ❎      |  NULL               |
+| Windows 7                                                                                                                |      ❎      |  NULL               |
+
+Please feel free to let me know if you can help me build wikiLYNX for Windows 7 and 8.1.
+
+### Linux
+
+wikiLYNX is available for Debian, RPM and Arch Linux users. You can download the DEB and RPM files from GitHub releases page or from [DAWN Public Archives](https://archive.pcland.co.in/DAWN/Projects/wikiLYNX). wikiLYNX is available on AUR for Arch Linux users.
+
+| Distribution                                                                                                          | Availability | Recommended Version     | System Architecture |
+| --------------------------------------------------------------------------------------------------------------------- |------------- | ------------------------| --------------------|
+| [Ubuntu (Debian)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikilynx_1.2.6-0_amd64.deb)  |      ☑️      | 22.04 LTS or above      |  amd64              |
+| [Fedora (RPM)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikilynx-1.2.6-0.fc40.x86_64.rpm)     |      ☑️      | 40           |  amd64              |
+| [Arch Linux (AUR)](https://aur.archlinux.org/packages/wikilynx)                                                       |      ☑️      | Built from source       |  any                |
+
+#### Ubuntu (Debian)
+
+Download deb from [here](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikilynx_1.2.6-0_amd64.deb).
+
+To install, open it with Software in GNOME or Discover in KDE or any other graphical package manager. To install using `apt` in cli, run the command
+
+```bash
+sudo apt install ./wikilynx_1.2.6-0_amd64.deb
+```
+
+You can also install by adding DAWN APT Repository
+
+```bash
+sudo sh -c "curl https://repo.pcland.co.in/.keys/dawn-pgp.public >> /usr/share/keyrings/dawn-pgp.public" 
+sudo sh -c "echo deb [arch=amd64 signed-by=/usr/share/keyrings/dawn-pgp.public] https://repo.pcland.co.in/apt stable main > /etc/apt/sources.list.d/dawn.list" 
+sudo apt update && sudo apt install wikilynx
+```
+
+#### Fedora (RPM)
+
+Download rpm from [here](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikilynx-1.2.6-0.fc40.x86_64.rpm).
+
+To install it, open it with a supported package manager or run the command
+
+```bash
+sudo dnf install ./wikilynx-1.2.6-0.fc40.x86_64.rpm
+```
+
+You can also install by adding DAWN RPM repository
+
+```bash
+sudo dnf config-manager --add-repo https://repo.pcland.co.in/rpm/dawn.repo
+sudo dnf install wikilynx
+```
+
+#### Arch Linux (AUR)
+
+Install using `yay` or any other `AUR` helper.
+
+##### yay
+
+```bash
+yay -S wikilynx
+```
+
+##### makepkg
+
+```bash
+git clone https://aur.archlinux.org/packages/wikilynx
+cd wikilynx
+makepkg -si
+```
+
+#### Build from Source
+
+You can also install the app by building from source using cmake.
+
+Prerequisites: cmake, qt6-webengine-dev
+
+```bash
+git clone https://github.com/flamboyantpenguin/wikilynx
+cd wikilynx/wikiLYNX
+cmake . && make
+sudo make install
+```
+
+### macOS
+
+Currently, wikiLYNX is not available for macOS. One is invited to raise suggestions on how the app can be packaged for macOS users.
+
+## Updates
+
+To update wikiLYNX, you can use the Maintenance Tool in Windows or update packages via your respective package managers for Linux. You can access Maintenance Tool from wikiLYNX start menu folder.
