@@ -20,36 +20,44 @@ wikiLYNX is available for Debian, RPM and Arch Linux users. You can download the
 
 | Distribution                                                                                                          | Availability | Recommended Version     | System Architecture |
 | --------------------------------------------------------------------------------------------------------------------- |------------- | ------------------------| --------------------|
-| [Ubuntu (Debian)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikilynx_1.2.6-0_amd64.deb)  |      ☑️      | 22.04 LTS or above      |  amd64              |
-| [Fedora (RPM)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikilynx-1.2.6-0.fc40.x86_64.rpm)     |      ☑️      | 40           |  amd64              |
+| [Ubuntu (Debian)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)  |      ☑️      | 22.04 LTS or above      |  amd64, arm64    |
+| [Fedora (RPM)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)     |      ☑️      | 40 or above           |  amd64              |
 | [Arch Linux (AUR)](https://aur.archlinux.org/packages/wikilynx)                                                       |      ☑️      | Built from source       |  any                |
 
 #### Ubuntu (Debian)
 
-Download deb from [here](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikilynx_1.2.6-0_amd64.deb).
+Download the respective deb file for your system architecture from [here](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest).
 
 To install, open it with Software in GNOME or Discover in KDE or any other graphical package manager. To install using `apt` in cli, run the command
 
 ```bash
-sudo apt install ./wikilynx_1.2.6-0_amd64.deb
+sudo apt install ./wikilynx_1.2.8-1_amd64.deb
 ```
 
 You can also install by adding DAWN APT Repository
 
+For amd64
 ```bash
 sudo sh -c "curl https://repo.pcland.co.in/.keys/dawn-pgp.public >> /usr/share/keyrings/dawn-pgp.public" 
 sudo sh -c "echo deb [arch=amd64 signed-by=/usr/share/keyrings/dawn-pgp.public] https://repo.pcland.co.in/apt stable main > /etc/apt/sources.list.d/dawn.list" 
 sudo apt update && sudo apt install wikilynx
 ```
 
+For arm64
+```bash
+sudo sh -c "curl https://repo.pcland.co.in/.keys/dawn-pgp.public >> /usr/share/keyrings/dawn-pgp.public" 
+sudo sh -c "echo deb [arch=arm64 signed-by=/usr/share/keyrings/dawn-pgp.public] https://repo.pcland.co.in/apt stable main > /etc/apt/sources.list.d/dawn.list" 
+sudo apt update && sudo apt install wikilynx
+```
+
 #### Fedora (RPM)
 
-Download rpm from [here](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikilynx-1.2.6-0.fc40.x86_64.rpm).
+Download rpm from [here](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikilynx-1.2.8-1.fc41.x86_64.rpm).
 
 To install it, open it with a supported package manager or run the command
 
 ```bash
-sudo dnf install ./wikilynx-1.2.6-0.fc40.x86_64.rpm
+sudo dnf install ./wikilynx-1.2.8-1.fc41.x86_64.rpm
 ```
 
 You can also install by adding DAWN RPM repository
