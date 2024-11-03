@@ -36,17 +36,9 @@ sudo apt install ./wikilynx_1.2.8-1_amd64.deb
 
 You can also install by adding DAWN APT Repository
 
-For amd64
 ```bash
 sudo sh -c "curl https://repo.pcland.co.in/.keys/dawn-pgp.public >> /usr/share/keyrings/dawn-pgp.public" 
-sudo sh -c "echo deb [arch=amd64 signed-by=/usr/share/keyrings/dawn-pgp.public] https://repo.pcland.co.in/apt stable main > /etc/apt/sources.list.d/dawn.list" 
-sudo apt update && sudo apt install wikilynx
-```
-
-For arm64
-```bash
-sudo sh -c "curl https://repo.pcland.co.in/.keys/dawn-pgp.public >> /usr/share/keyrings/dawn-pgp.public" 
-sudo sh -c "echo deb [arch=arm64 signed-by=/usr/share/keyrings/dawn-pgp.public] https://repo.pcland.co.in/apt stable main > /etc/apt/sources.list.d/dawn.list" 
+sudo sh -c "echo deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/dawn-pgp.public] https://repo.pcland.co.in/apt stable main > /etc/apt/sources.list.d/dawn.list" 
 sudo apt update && sudo apt install wikilynx
 ```
 
