@@ -82,6 +82,8 @@ Use any IDE like Qt Creator to modify the files. Do note the following before yo
 - Respect everyone
 - Follow exisiting project structure
 - Follow contribution guidelines
+- Check changes before you commit them
+- Avoid adding secrets, build files or user configurations to commits
 
 The source files are in wikiLYNX directory.
 
