@@ -20,8 +20,8 @@ wikiLYNX is available for Debian, RPM and Arch Linux users. You can download the
 
 | Distribution                                                                                                          | Availability | Recommended Version     | System Architecture |
 | --------------------------------------------------------------------------------------------------------------------- |------------- | ------------------------| --------------------|
-| [Ubuntu (Debian)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)  |      ☑️      | 22.04 LTS or above      |  amd64, arm64    |
-| [Fedora (RPM)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)     |      ☑️      | 41                      |  amd64              |
+| [Ubuntu (Debian)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)  |      ☑️      | 22.04 LTS or above      |  amd64, i386, arm64, armhf    |
+| [Fedora (RPM)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)     |      ☑️      | 41                      |  amd64, armhf          |
 | [Arch Linux (AUR)](https://aur.archlinux.org/packages/wikilynx)                                                       |      ☑️      | Built from source       |  any                |
 
 #### Ubuntu (Debian)
@@ -38,7 +38,7 @@ You can also install by adding DAWN APT Repository
 
 ```bash
 sudo sh -c "curl https://repo.pcland.co.in/.keys/dawn-pgp.public >> /usr/share/keyrings/dawn-pgp.public" 
-sudo sh -c "echo deb [arch=$(dpkg --print-architecture) signed-by=/usr/share/keyrings/dawn-pgp.public] https://repo.pcland.co.in/apt stable main > /etc/apt/sources.list.d/dawn.list" 
+sudo sh -c "echo deb [igned-by=/usr/share/keyrings/dawn-pgp.public] https://repo.pcland.co.in/apt stable main > /etc/apt/sources.list.d/dawn.list" 
 sudo apt update && sudo apt install wikilynx
 ```
 
