@@ -11,5 +11,7 @@ Three college students studying Engineering at a college in Ernakulam, depressed
 
 # Installation
 
-You can install wikiLYNX on Windows or Linux. Check the [latest release](https://github.com/flamboyantpenguin/wikilynx/releases/latest) for installation assets or read the [installation wiki](https://github.com/flamboyantpenguin/wikilynx/wiki/Installation). 
+You can install wikiLYNX on Windows or Linux. wikiLYNX can be ported to macOS, however has not been done due to my busy schedule. One who is interested in seeing wikiLYNX on macOS can open a pull request or an issue or [mail me](mailto:penguin@pcland.co.in). 
+
+Check the [latest release](https://github.com/flamboyantpenguin/wikilynx/releases/latest) for installation assets or read the [installation wiki](https://github.com/flamboyantpenguin/wikilynx/wiki/Installation). 
 
