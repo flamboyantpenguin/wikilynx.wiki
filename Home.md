@@ -18,18 +18,6 @@ wikiLYNX is currently available on Windows and Linux.
 | [<img src="https://github.com/user-attachments/assets/410801d9-79a6-4a69-b783-976f0592ecdb" width="48">](https://github.com/flamboyantpenguin/wikilynx/wiki/Installation#windows)                   |      ☑️      |  amd64               | Windows 10 and above  |
 | [<img src="https://github.com/user-attachments/assets/041eb89f-7c98-4e18-b3c9-ac448558a9dd" width="48">](https://github.com/flamboyantpenguin/wikilynx/wiki/Installation#linux)                   |      ☑️      |  amd64, i386, arm64, armhf | Debian, RPM, Arch    |
 
-## Windows 
-
-## Linux 
-
-| OS | Auto Update Support | System Architecture  | Supported Version |
-| ---------|------------- | -------------------- | --------------------- |
-| Debian |      ☑️      |  amd64, i386, arm64, armhf | Debian 12 |
-| Fedora (RPM) |      ☑️      |  amd64, i386, arm64, armhf | 40, 41    |
-| Arch Linux |      ☑️      |  amd64, i386, arm64, armhf | It's Arch Linux man, keep it updated |
-
-
-
 wikiLYNX can be ported to macOS, however has not been done due to my busy schedule. One who is interested in seeing wikiLYNX on macOS can open a pull request or an issue or [mail me](mailto:penguin@pcland.co.in). 
 
 Check the [latest release](https://github.com/flamboyantpenguin/wikilynx/releases/latest) for installation assets or read the [installation wiki](https://github.com/flamboyantpenguin/wikilynx/wiki/Installation). 
