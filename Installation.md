@@ -54,6 +54,15 @@ sudo dnf install ./wikilynx-1.3.0-1.fc41.x86_64.rpm
 
 You can also install by adding DAWN RPM repository
 
+Fedora 41
+
+```bash
+sudo dnf config-manager addrepo --from-repofile=https://repo.pcland.co.in/rpm/dawn.repo
+sudo dnf install wikilynx
+```
+
+Fedora 40
+
 ```bash
 sudo dnf config-manager --add-repo https://repo.pcland.co.in/rpm/dawn.repo
 sudo dnf install wikilynx
