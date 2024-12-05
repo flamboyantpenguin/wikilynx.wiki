@@ -6,11 +6,9 @@ The app is available for Windows and Linux. One was unable to port the app to An
 
 wikiLYNX Browser is available as an installation for Windows 10 and above. Download the online installer from [here](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikiLYNX_win_installer_amd64.exe). You can update wikiLYNX using the MaintenanceTool from Start Menu.
 
-| Platform                                                                                                                 | Availability | System Architecture |
+| Platform                                                                                                                 | Autoupdate Support | System Architecture |
 | -------------------------------------------------------------------------------------------------------------------------|------------- | --------------------|
 | [Windows 10/11](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikiLYNX_win_installer_amd64.exe) |      ☑️      |  amd64              |
-| Windows 8.1                                                                                                              |      ❎      |  NULL               |
-| Windows 7                                                                                                                |      ❎      |  NULL               |
 
 Please feel free to let me know if you can help me build wikiLYNX for Windows 7 and 8.1.
 
