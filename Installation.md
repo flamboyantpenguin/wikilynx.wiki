@@ -86,6 +86,12 @@ cd wikilynx
 makepkg -si
 ```
 
+#### AppImage
+
+After spending a good amount of time meddling, I have managed to deploy wikiLYNX as an AppImage. Since it's compiled in Ubuntu 20.04 LTS with Qt 5.15.2, it should be supported in most of the systems. All you have to do is download the file and run it. 
+
+Currently it's available for x86_64 only. Download the latest one from [here](https://github.com/flamboyantpenguin/wikilynx/latest/download/wikiLYNX-1.3.0-x86_64.AppImage)
+
 #### Build from Source
 
 You can also install the app by building from source using cmake.
