@@ -44,7 +44,7 @@ You can install Qt6, gcc and cmake from your package manager.
 For Ubuntu
 
 ```bash
-sudo apt install qt6-webengine-dev cmake git
+sudo apt install qt6-webengine-dev cmake git libgl1-mesa-dev 
 ```
 
 For Fedora
