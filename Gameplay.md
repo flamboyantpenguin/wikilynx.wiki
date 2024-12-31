@@ -1,5 +1,11 @@
 # Welcome to wikiLYNX
 
+wikiLYNX is a game browser for playing Wikipedia speed-runs. This is also know by various other names notably Wikiracing in the Wikipedia wiki itself. You can learn more about it in this [Wikipedia Article](https://en.wikipedia.org/wiki/Wikiracing). In a nutshell, you're tasked with navigating through the hyper links on a page to reach the designated article within a short time or within a path length. 
+
+wikiLYNX is designed as a level-based system. This means each game is stored as a `level`. Each level consists of checkpoints. Your task is to navigate from the first checkpoint to the next one; clearing checkpoints incrementally. We have included some levels within the game and you can select and play them from the welcome screen. You can also create custom levels or play randomly generated levels.  
+
+As of wikiLYNX 1.5.5, name of each level acts as a unique identifier for the level. This shall be changed in the upcoming version of wikiLYNX featuring multiplayer game sessions. 
+
 # Basics
 
 # Gameplay Settings
@@ -10,10 +16,22 @@
 
 ## Downloading Levels
 
+We have made some more levels and stored them in [DAWN Archives](https://archive.dawn.org.in). You can download these external levels via this dialog. Levels promoted in GitHub discussions would be uploaded here as well, making it available to all wikiLYNX users. 
+
+To download a level, click on the small download button near each levels. You can delete them after downloading by clicking on the `Delete` icon (the download icon changes to delete after you download a level). 
+
 ## Importing/Exporting Levels
+
+All custom levels in the game can be exported as a `json` file. Click on the `Export` button and select a folder to save all the levels as `json` in the selected folder. 
+
+To import levels, click on `Import` and select a `json` file to import levels from the selected file. 
 
 ## Generate Random Levels
 
 # Manage Logs
+
+Each game session stored logs in a folder named `.wikilynx/logs/instanceYYYYMMDDSSHHMMSS`. Each instance directory consists of a report and game browser history. Though this doesn't consume much of your disk space, you can delete them by clicking on the `Clear Logs` button in Settings Tab. 
+
+To view this directory, click on `Show Logs` button. 
 
 # Settings File
