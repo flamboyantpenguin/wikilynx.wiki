@@ -1,3 +1,5 @@
+# [Home](https://github.com/flamboyantpenguin/wikilynx/wiki)
+
 # Game
 
 Learn more about the game, gameplay and configuration options 
