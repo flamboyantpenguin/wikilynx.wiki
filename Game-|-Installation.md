@@ -21,7 +21,7 @@ wikiLYNX is available for Debian, RPM and Arch Linux users. You can download the
 | [Ubuntu (Debian)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)  |      ☑️      | 20.04 LTS or above (Debian 11 or above)      |  amd64, i386, arm64, armhf    |
 | [Fedora (RPM)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)     |      ☑️      | 39 or above                      |  amd64, arm64          |
 | [Arch Linux (AUR)](https://aur.archlinux.org/packages/wikilynx)                                                       |      ☑️      | Built from source       |  amd64, arm64                |
-| [AppImage](https://github.com/flamboyantpenguin/wikilynx/releases/latest/download/wikiLYNX-1.3.0-x86_64.AppImage)                                                       |      ❎      | glibc2.31 or above       |  amd64, i386, arm64                |
+| [AppImage](https://github.com/flamboyantpenguin/wikilynx/releases/latest/download/wikiLYNX-1.3.0-x86_64.AppImage)                                                       |      ❎      | glibc2.31 or above       |  amd64, arm64                |
 
 #### Ubuntu (Debian)
 
