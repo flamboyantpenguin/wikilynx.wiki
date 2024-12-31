@@ -1,3 +1,6 @@
+> [!IMPORTANT]  
+> This wiki is still under development. Sorry for the delay in updating wiki pages. 
+
 # Welcome to wikiLYNX
 
 wikiLYNX is a game browser for playing Wikipedia speed-runs. This is also know by various other names notably Wikiracing in the Wikipedia wiki itself. You can learn more about it in this [Wikipedia Article](https://en.wikipedia.org/wiki/Wikiracing). In a nutshell, you're tasked with navigating through the hyper links on a page to reach the designated article within a short time or within a path length. 
