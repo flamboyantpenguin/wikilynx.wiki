@@ -7,4 +7,9 @@ Learn more about the game, gameplay and configuration options
 - [Wikipedia Speedruns](https://github.com/flamboyantpenguin/wikilynx/wiki/Game-%7C-Wikipedia-Speed%E2%80%90runs)
 - [Suggestions and Feedback](https://github.com/flamboyantpenguin/wikilynx/wiki/Game-%7C-Suggestions-and-Feedback)
 
-#
+# Development
+
+Learn more about the behind the scenes of the game. 
+
+- [Basics](https://github.com/flamboyantpenguin/wikilynx/wiki/Dev-%7C-Basics)
+- [Deployment](https://github.com/flamboyantpenguin/wikilynx/wiki/Dev-%7C-Deployment)
