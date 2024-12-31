@@ -1,4 +1,4 @@
-# Game
+Game
 
 Learn more about the game, gameplay and configuration options 
 
