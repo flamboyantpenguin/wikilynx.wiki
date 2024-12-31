@@ -13,3 +13,5 @@ Learn more about the behind the scenes of the game.
 
 - [Basics](https://github.com/flamboyantpenguin/wikilynx/wiki/Dev-%7C-Basics)
 - [Deployment](https://github.com/flamboyantpenguin/wikilynx/wiki/Dev-%7C-Deployment)
+
+If this wiki looks really bad or if you have any feedback contact [penguin@dawn.org.in](mailto:penguin@dawn.org.in)
