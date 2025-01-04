@@ -110,4 +110,6 @@ Currently, wikiLYNX is not available for macOS. One is invited to raise suggesti
 
 ## Updates
 
-To update wikiLYNX, you can use the Maintenance Tool in Windows or update packages via your respective package managers for Linux. You can access Maintenance Tool from wikiLYNX start menu folder.
+To update wikiLYNX, you can use the Maintenance Tool in Windows or update packages via your respective package managers for Linux. You can access Maintenance Tool from wikiLYNX start menu folder. 
+
+AppImage users have to manually download the latest version from GitHub release page. 
