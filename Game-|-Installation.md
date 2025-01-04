@@ -106,7 +106,7 @@ sudo make install
 
 ### macOS
 
-Currently, wikiLYNX is not available for macOS. One is invited to raise suggestions on how the app can be packaged for macOS users.
+Currently, wikiLYNX is not available for macOS. If one's interested in seeing wikiLYNX for macOS, do let me know. 
 
 ## Updates
 
