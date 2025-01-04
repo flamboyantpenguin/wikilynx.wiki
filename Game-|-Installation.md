@@ -23,7 +23,7 @@ wikiLYNX is available for Debian, RPM and Arch Linux users. You can download the
 | [<img src="https://cdn0.iconfinder.com/data/icons/flat-round-system/512/archlinux-1024.png" width=64>](https://aur.archlinux.org/packages/wikilynx) | ☑️ | Built from source | amd64, arm64 |
 | [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/App-image-logo.svg/2048px-App-image-logo.svg.png" width=64>](https://github.com/flamboyantpenguin/wikilynx/releases/latest/download/wikiLYNX-1.3.0-x86_64.AppImage)                                                       | ❎ | glibc2.31 or above | amd64, i386, arm64 |
 
-#### Ubuntu (Debian)
+#### Debian (Ubuntu, Zorin OS etc) 
 
 Download the respective deb file for your system architecture from [here](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest).
 
