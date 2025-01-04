@@ -16,8 +16,8 @@ wikiLYNX is currently available on Windows and Linux.
 
 | Platform                                                                                                                 | Auto Update Support | System Architecture  | OS Version/Distribution            |
 | -------------------------------------------------------------------------------------------------------------------------|------------- | -------------------- | --------------------- |
-| [<img src="https://github.com/user-attachments/assets/410801d9-79a6-4a69-b783-976f0592ecdb" width="48">](https://github.com/flamboyantpenguin/wikilynx/wiki/Installation#windows)                   |      ☑️      |  amd64               | Windows 10 and above  |
-| [<img src="https://github.com/user-attachments/assets/041eb89f-7c98-4e18-b3c9-ac448558a9dd" width="48">](https://github.com/flamboyantpenguin/wikilynx/wiki/Installation#linux)                   |      ☑️      |  amd64, i386, arm64, armhf | Debian, Fedora, Arch, AppImage |
+| [<img src="https://github.com/user-attachments/assets/410801d9-79a6-4a69-b783-976f0592ecdb" width="48">](https://github.com/flamboyantpenguin/wikilynx/wiki/Game-%7C-Installation#windows)                   |      ☑️      |  amd64               | Windows 10 and above  |
+| [<img src="https://github.com/user-attachments/assets/041eb89f-7c98-4e18-b3c9-ac448558a9dd" width="48">](https://github.com/flamboyantpenguin/wikilynx/wiki/Game-%7C-Installation#linux)                   |      ☑️      |  amd64, i386, arm64, armhf | Debian, Fedora, Arch, AppImage |
 
 wikiLYNX can be ported to macOS, however has not been done due to my busy schedule. One who is interested in seeing wikiLYNX on macOS can open a pull request or an issue or [mail me](mailto:penguin@pcland.co.in). 
 
