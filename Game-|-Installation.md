@@ -10,7 +10,7 @@ wikiLYNX Browser is available as an installation for Windows 10 and above. Downl
 | ---------|----------------------|------------------- | --------------------|
 | [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Windows_logo_-_2021.svg/240px-Windows_logo_-_2021.svg.png" width=64>](https://github.com/flamboyantpenguin/wikilynx/releases/latest/download/wikiLYNX_win_installer_amd64.exe) | Windows 10 or above | ☑️ | x86_64 |
 
-Please feel free to let me know if you can help me build wikiLYNX for Windows 7 and 8.1.
+Please feel free to let me know if you're interested in building wikiLYNX for Windows 7 and 8.1.
 
 ### Linux
 
