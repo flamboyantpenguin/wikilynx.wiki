@@ -6,9 +6,9 @@ The app is available for Windows and Linux. One was unable to port the app to An
 
 wikiLYNX Browser is available as an installation for Windows 10 and above. Download the online installer from [here](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikiLYNX_win_installer_amd64.exe). You can update wikiLYNX using the MaintenanceTool from Start Menu.
 
-| Platform                                                                                                                 | Autoupdate Support | System Architecture |
-| -------------------------------------------------------------------------------------------------------------------------|------------- | --------------------|
-| [Windows 10/11](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikiLYNX_win_installer_amd64.exe) |      ☑️      |  amd64              |
+| Platform | Recommended Version  | Autoupdate Support | System Architecture |
+| ---------|----------------------|------------------- | --------------------|
+| [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Windows_logo_-_2021.svg/240px-Windows_logo_-_2021.svg.png" width=64>](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest/download/wikiLYNX_win_installer_amd64.exe) | Windows 10 or above |      ☑️      |  x86_64 |
 
 Please feel free to let me know if you can help me build wikiLYNX for Windows 7 and 8.1.
 
@@ -16,12 +16,12 @@ Please feel free to let me know if you can help me build wikiLYNX for Windows 7 
 
 wikiLYNX is available for Debian, RPM and Arch Linux users. You can download the DEB and RPM files from GitHub releases page or from [DAWN Public Archives](https://archive.pcland.co.in/DAWN/Projects/wikiLYNX). wikiLYNX is available on AUR for Arch Linux users.
 
-| Distribution                                                                                                          | Autoupdate Support | Recommended Version     | System Architecture |
-| --------------------------------------------------------------------------------------------------------------------- |------------- | ------------------------| --------------------|
-| [Ubuntu (Debian)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)  |      ☑️      | 20.04 LTS or above (Debian 11 or above)      |  amd64, i386, arm64, armhf    |
-| [Fedora (RPM)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)     |      ☑️      | 39 or above                      |  amd64, arm64          |
+| Distribution | Autoupdate Support | Recommended Version     | System Architecture |
+| ------------ |------------------- | ------------------------| --------------------|
+| [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Openlogo-debianV2.svg/1200px-Openlogo-debianV2.svg.png" width=64>](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)  |      ☑️      | 20.04 LTS or above (Debian 11 or above)      |  amd64, i386, arm64, armhf    |
+| [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Fedora_logo.svg/2048px-Fedora_logo.svg.png" width=64>](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)     |      ☑️      | 39 or above |  amd64, arm64          |
 | [<img src="https://cdn0.iconfinder.com/data/icons/flat-round-system/512/archlinux-1024.png" width=64>](https://aur.archlinux.org/packages/wikilynx)                                                       |      ☑️      | Built from source       |  amd64, arm64                |
-| [AppImage](https://github.com/flamboyantpenguin/wikilynx/releases/latest/download/wikiLYNX-1.3.0-x86_64.AppImage)                                                       |      ❎      | glibc2.31 or above       |  amd64, arm64                |
+| [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/App-image-logo.svg/2048px-App-image-logo.svg.png" width=64>](https://github.com/flamboyantpenguin/wikilynx/releases/latest/download/wikiLYNX-1.3.0-x86_64.AppImage)                                                       |      ❎      | glibc2.31 or above       |  amd64, arm64                |
 
 #### Ubuntu (Debian)
 
