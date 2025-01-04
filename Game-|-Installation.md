@@ -43,12 +43,12 @@ sudo apt update && sudo apt install wikilynx
 
 #### Fedora (RPM)
 
-Download rpm from [here](https://github.com/flamboyantpenguin/wikilynx/releases/latest).
+First, download the `.rpm` file from [here](https://github.com/flamboyantpenguin/wikilynx/releases/latest) for your respective distribution. 
 
-To install it, open it with a supported package manager or run the command
+To install it, open it with a supported package manager or run the command 
 
 ```bash
-sudo dnf install ./wikilynx-1.5.5-3.fc41.x86_64.rpm
+sudo dnf install ./wikilynx-1.5.5-3.fc<ver>.x86_64.rpm # Replace <ver> with your Fedora version (fc39, fc40 or fc41) 
 ```
 
 You can also install by adding DAWN RPM repository
