@@ -95,7 +95,7 @@ It's available for `amd64`, `i386`, `arm64` and `armhf` for Debian 11 and above.
 
 You can also install the app by building from source using cmake.
 
-Prerequisites: cmake, qt6-webengine-dev
+Prerequisites: Check [Dev | Basics](https://github.com/flamboyantpenguin/wikilynx/wiki/Dev-%7C-Basics#building-from-source--linux) section for more info 
 
 ```bash
 git clone https://github.com/flamboyantpenguin/wikilynx
