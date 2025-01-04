@@ -20,7 +20,7 @@ wikiLYNX is available for Debian, RPM and Arch Linux users. You can download the
 | --------------------------------------------------------------------------------------------------------------------- |------------- | ------------------------| --------------------|
 | [Ubuntu (Debian)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)  |      ☑️      | 20.04 LTS or above (Debian 11 or above)      |  amd64, i386, arm64, armhf    |
 | [Fedora (RPM)](https://github.com/flamboyantpenguin/wikiLYNX/releases/latest)     |      ☑️      | 39 or above                      |  amd64, arm64          |
-| [Arch Linux (AUR)](https://aur.archlinux.org/packages/wikilynx)                                                       |      ☑️      | Built from source       |  amd64, arm64                |
+| [<img src="https://cdn0.iconfinder.com/data/icons/flat-round-system/512/archlinux-1024.png" width=64>](https://aur.archlinux.org/packages/wikilynx)                                                       |      ☑️      | Built from source       |  amd64, arm64                |
 | [AppImage](https://github.com/flamboyantpenguin/wikilynx/releases/latest/download/wikiLYNX-1.3.0-x86_64.AppImage)                                                       |      ❎      | glibc2.31 or above       |  amd64, arm64                |
 
 #### Ubuntu (Debian)
@@ -30,7 +30,7 @@ Download the respective deb file for your system architecture from [here](https:
 To install, open it with Software in GNOME or Discover in KDE or any other graphical package manager. To install using `apt` in cli, run the command
 
 ```bash
-sudo apt install ./wikilynx_1.5.5-1_amd64.deb
+sudo apt install ./wikilynx_1.5.5-3_amd64.deb
 ```
 
 You can also install by adding DAWN APT Repository
@@ -48,7 +48,7 @@ Download rpm from [here](https://github.com/flamboyantpenguin/wikilynx/releases/
 To install it, open it with a supported package manager or run the command
 
 ```bash
-sudo dnf install ./wikilynx-1.5.5-1.fc41.x86_64.rpm
+sudo dnf install ./wikilynx-1.5.5-3.fc41.x86_64.rpm
 ```
 
 You can also install by adding DAWN RPM repository
@@ -87,9 +87,9 @@ makepkg -si
 
 #### AppImage
 
-After spending a good amount of time meddling, I have managed to deploy wikiLYNX as an AppImage. Since it's compiled in Ubuntu 20.04 LTS with Qt 5.15.2, it should be supported in most of the systems. All you have to do is download the file and run it. 
+After spending a good amount of time meddling, I have managed to deploy wikiLYNX as an AppImage. Since it's compiled in Debian 11 with Qt 5.15.2, it should be supported in most of the systems. All you have to do is download from [GitHub release page](https://github.com/flamboyantpenguin/wikilynx/releases/latest) the file and run it. 
 
-Currently it's available for x86_64 only. Download the latest one from [here](https://github.com/flamboyantpenguin/wikilynx/releases/latest/download/wikiLYNX-1.5.5-x86_64.AppImage)
+It's available for `amd64`, `i386`, `arm64` and `armhf` for Debian 11 and above. 
 
 #### Build from Source
 
