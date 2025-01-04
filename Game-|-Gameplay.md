@@ -1,5 +1,5 @@
 > [!IMPORTANT]  
-> This wiki is still under development. Sorry for the delay in updating wiki pages. 
+> This wiki is still under development
 
 # Welcome to wikiLYNX once again!👋 
 
