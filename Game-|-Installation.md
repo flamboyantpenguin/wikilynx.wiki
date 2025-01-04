@@ -1,6 +1,6 @@
 ## Installation Instructions
 
-The app is available for Windows and Linux. One was unable to port the app to Android since Qt Webengine is still not available for Android. Qt Webview is deprecated. To see all available installation files, check [DAWN Public Archives](https://archive.dawn.org.in/DAWN/Projects/wikiLYNX/download). All project files from DAWN are hosted here.
+The app is available for Windows and Linux. One was unable to port the app to Android since Qt Webengine is still not available for Android. Qt Webview is deprecated. To see all available installation files, check [DAWN Public Archives](https://archive.dawn.org.in/DAWN/Projects/wikiLYNX/downloads). All project files from DAWN are hosted here.
 
 ### Windows
 
