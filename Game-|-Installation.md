@@ -18,7 +18,7 @@ wikiLYNX is available for Debian, RPM and Arch Linux users. You can download the
 
 | Distribution | Autoupdate Support | Recommended Version     | System Architecture |
 | ------------ |------------------- | ------------------------| --------------------|
-| [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Openlogo-debianV2.svg/1200px-Openlogo-debianV2.svg.png" width=64>](https://github.com/flamboyantpenguin/wikilynx/wiki/Game-%7C-Installation#fedora-rpm)  | ☑️ | Debian 11 or above (20.04 LTS or above) | amd64, i386, arm64, armhf |
+| [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Openlogo-debianV2.svg/1200px-Openlogo-debianV2.svg.png" width=64>](https://github.com/flamboyantpenguin/wikilynx/wiki/Game-%7C-Installation#debian-ubuntu-zorin-os-etc)  | ☑️ | Debian 11 or above (20.04 LTS or above) | amd64, i386, arm64, armhf |
 | [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Fedora_logo.svg/2048px-Fedora_logo.svg.png" width=64>](https://github.com/flamboyantpenguin/wikilynx/wiki/Game-%7C-Installation#fedora-rpm)     | ☑️ | 39 or above | amd64, arm64 |
 | [<img src="https://cdn0.iconfinder.com/data/icons/flat-round-system/512/archlinux-1024.png" width=64>](https://github.com/flamboyantpenguin/wikilynx/wiki/Game-%7C-Installation#arch-linux-aur) | ☑️ | Built from source | amd64, arm64 |
 | [<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/App-image-logo.svg/2048px-App-image-logo.svg.png" width=64>](https://github.com/flamboyantpenguin/wikilynx/wiki/Game-%7C-Installation#appimage)                                                       | ❎ | glibc2.31 or above | amd64, i386, arm64 |
