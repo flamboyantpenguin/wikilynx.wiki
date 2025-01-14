@@ -23,7 +23,7 @@ When you open wikiLYNX, you will be greeted by this dialog. This dialog is the W
 
 - `Select Level`: Click here to open the level selector and double click on it to select it 
 - `INIT!`: Starts the game. Make sure you have selected a level of your choice before you do this 
-- 'Are you feeling lucky?`: Click on this to random generate a level and play it instantly. Do note there is a small time lag for generation which is based on your network speed as well 
+- `Are you feeling lucky?`: Click on this to random generate a level and play it instantly. Do note there is a small time lag for generation which is based on your network speed as well 
 - `News`: Learn latest news and updates about the game 
 - `Stats`: View Leaderboard
 - `About`: View game info, credits and license
