@@ -19,6 +19,23 @@ In a nutshell, click on the `Select Level` button and double click on a level to
 
 When you open wikiLYNX, you will be greeted by this dialog. This dialog is the Welcome Dialog. This is basically a "Main Menu" or a bridge to all other options, features and parts of the game. 
 
+### Play Tab
+
+- `Select Level`: Click here to open the level selector and double click on it to select it 
+- `INIT!`: Starts the game. Make sure you have selected a level of your choice before you do this 
+- 'Are you feeling lucky?`: Click on this to random generate a level and play it instantly. Do note there is a small time lag for generation which is based on your network speed as well 
+- `News`: Learn latest news and updates about the game 
+- `Stats`: View Leaderboard
+- `About`: View game info, credits and license
+- `Refresh`: The button acts as a fail-safe refresh button to reload game data from disk 
+
+### Settings Tab
+
+- `Enable keyboard`: By default the keyboard is disabled during a game session. Turn this on to enable keyboard. This is to encourage players to use the hyperlinks on the page instead. You may need to turn this on for accessibility support 
+- `Edit Level`: Open the level editor to manage custom levels 
+- `View Logs`: Open the logs directory. Learn how logs are stored in the Logs section
+- `Clear Logs`: Clear all logs. This won't delete game data
+
 # Gameplay Settings ⚙️ 
 
 # Adding/Editing Custom Levels ➕ 
