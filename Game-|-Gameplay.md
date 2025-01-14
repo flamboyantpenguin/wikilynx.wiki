@@ -37,6 +37,8 @@ When you open wikiLYNX, you will be greeted by this dialog. This dialog is the W
 
 ![WelcomeDialog_SettingsTab](https://projects.dawn.org.in/wikilynx/.cfg/assets/WelcomeDialog_SettingsPage.png)
 
+- `Allow external sites`: Allow sites outside wikipedia.org. By default if you access sites outside wikipedia.org, you will be redirected to the last checkpoint of the game session
+- `Allow changing game window during game session`: By default if you minimize the app or use `Alt + Tab` combo to change windows, the app will close abruptly. This is something we introduced to encourage users to play the game fair
 - `Enable keyboard`: By default the keyboard is disabled during a game session. Turn this on to enable keyboard. This is to encourage players to use the hyperlinks on the page instead. You may need to turn this on for accessibility support 
 - `Edit Level`: Open the level editor to manage custom levels 
 - `View Logs`: Open the logs directory. Learn how logs are stored in the [Logs section](https://github.com/flamboyantpenguin/wikilynx/wiki/Game-%7C-Gameplay#manage-logs-)
