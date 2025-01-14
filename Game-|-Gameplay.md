@@ -15,11 +15,11 @@ In a nutshell, click on the `Select Level` button and double click on a level to
 
 ## Welcome Dialog 
 
-![WelcomeDialog](https://projects.dawn.org.in/wikilynx/.cfg/assets/WelcomeDialog.png)
-
 When you open wikiLYNX, you will be greeted by this dialog. This dialog is the Welcome Dialog. This is basically a "Main Menu" or a bridge to all other options, features and parts of the game.
 
 ### Play Tab
+
+![WelcomeDialog](https://projects.dawn.org.in/wikilynx/.cfg/assets/WelcomeDialog.png)
 
 - `Select Level`: Click here to open the level selector and double click on it to select it 
 - `INIT!`: Starts the game. Make sure you have selected a level of your choice before you do this 
