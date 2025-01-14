@@ -48,7 +48,9 @@ When you open wikiLYNX, you will be greeted by this dialog. This dialog is the W
 
 ![LevelEditor](https://projects.dawn.org.in/wikilynx/.cfg/assets/LevelEditorDialog.png)
 
-## Downloading Levels ⬇️ 
+## Downloading Levels ⬇️
+
+![DownloadLevelDialog](https://projects.dawn.org.in/wikilynx/.cfg/assets/DownloadLevelDialog.png)
 
 We have made some more levels and stored them in [DAWN Archives](https://archive.dawn.org.in). You can download these external levels via this dialog. Levels promoted in GitHub discussions would be uploaded here as well, making it available to all wikiLYNX users. 
 
