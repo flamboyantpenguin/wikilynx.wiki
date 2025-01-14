@@ -3,13 +3,19 @@
 
 # Welcome to wikiLYNX once again!👋 
 
-wikiLYNX is a game browser for playing Wikipedia speed-runs. This is also know by various other names notably Wikiracing in the Wikipedia wiki itself. You can learn more about it in this [Wikipedia Article](https://en.wikipedia.org/wiki/Wikiracing). In a nutshell, you're tasked with navigating through the hyper links on a page to reach the designated article within a short time or within a path length. 
+wikiLYNX is a game browser for playing Wikipedia speed-runs. Wikipedia speed-run is the game of navigating through Wikipedia hyperlinks as fast as possible via the shortest path to reach a destination article. You can learn more about it in this [Wikipedia Article](https://en.wikipedia.org/wiki/Wikipedia:Wiki_Game). In a nutshell, you're tasked with navigating through the hyper links on a page to reach the designated article within a short time or within a path length. 
 
 wikiLYNX is designed as a level-based system. This means each game is stored as a `level`. Each level consists of checkpoints. Your task is to navigate from the first checkpoint to the next one; clearing checkpoints incrementally. We have included some levels within the game and you can select and play them from the welcome screen. You can also create custom levels or play randomly generated levels.  
 
-As of wikiLYNX 1.5.5, name of each level acts as a unique identifier for the level. This shall be changed in the upcoming version of wikiLYNX featuring multiplayer game sessions. 
+As of wikiLYNX 1.5.6, name of each level acts as a unique identifier for the level. This shall be changed in the upcoming version of wikiLYNX featuring multiplayer game sessions. 
 
 # Basics ℹ️ 
+
+## Welcome Dialog 
+
+![WelcomeDialog](https://projects.dawn.org.in/wikilynx/.cfg/assets/WelcomeDialog.png)
+
+When you open wikiLYNX, you will be greeted by this dialog. This dialog is the Welcome Dialog. This is basically a "Main Menu" or a bridge to all other options, features and parts of the game. 
 
 # Gameplay Settings ⚙️ 
 
