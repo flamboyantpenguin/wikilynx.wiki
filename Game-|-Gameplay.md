@@ -9,7 +9,7 @@ wikiLYNX is designed as a level-based system. This means each game is stored as 
 
 As of wikiLYNX 1.5.6, name of each level acts as a unique identifier for the level. This shall be changed in the upcoming version of wikiLYNX featuring multiplayer game sessions. 
 
-# Basics ℹ️ 
+# Basics ℹ️
 
 In a nutshell, click on the `Select Level` button and double click on a level to select it. Then press `Enter` or click on `INIT!` to start the game. Enter your name on the line edit (`Who art thou?`) to register your name for Leaderboard. Leaving it empty registers the name as `Blondie`. You can click on the `Are you feeling lucky?` button to generate a random level on the go and play it. To learn more about other options, custom levels and more, read the following sections. 
 
@@ -17,7 +17,7 @@ In a nutshell, click on the `Select Level` button and double click on a level to
 
 ![WelcomeDialog](https://projects.dawn.org.in/wikilynx/.cfg/assets/WelcomeDialog.png)
 
-When you open wikiLYNX, you will be greeted by this dialog. This dialog is the Welcome Dialog. This is basically a "Main Menu" or a bridge to all other options, features and parts of the game. 
+When you open wikiLYNX, you will be greeted by this dialog. This dialog is the Welcome Dialog. This is basically a "Main Menu" or a bridge to all other options, features and parts of the game.
 
 ### Play Tab
 
@@ -34,6 +34,8 @@ When you open wikiLYNX, you will be greeted by this dialog. This dialog is the W
 ![GameWindow](https://projects.dawn.org.in/wikilynx/.cfg/assets/GameWindow.png)
 
 ### Settings Tab
+
+![WelcomeDialog_SettingsTab](https://projects.dawn.org.in/wikilynx/.cfg/assets/WelcomeDialog_SettingsPage.png)
 
 - `Enable keyboard`: By default the keyboard is disabled during a game session. Turn this on to enable keyboard. This is to encourage players to use the hyperlinks on the page instead. You may need to turn this on for accessibility support 
 - `Edit Level`: Open the level editor to manage custom levels 
