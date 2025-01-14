@@ -27,7 +27,11 @@ When you open wikiLYNX, you will be greeted by this dialog. This dialog is the W
 - `News`: Learn latest news and updates about the game 
 - `Stats`: View Leaderboard
 - `About`: View game info, credits and license
-- `Refresh`: The button acts as a fail-safe refresh button to reload game data from disk 
+- `Refresh`: The button acts as a fail-safe refresh button to reload game data from disk
+
+### GameSession
+
+![GameWindow](https://projects.dawn.org.in/wikilynx/.cfg/assets/GameWindow.png)
 
 ### Settings Tab
 
@@ -41,6 +45,8 @@ When you open wikiLYNX, you will be greeted by this dialog. This dialog is the W
 # Adding/Editing Custom Levels ➕ 
 
 ## Level Editor ✏️ 
+
+![LevelEditor](https://projects.dawn.org.in/wikilynx/.cfg/assets/LevelEditorDialog.png)
 
 ## Downloading Levels ⬇️ 
 
