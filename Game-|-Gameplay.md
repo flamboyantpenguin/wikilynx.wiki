@@ -11,7 +11,7 @@ As of wikiLYNX 1.5.6, name of each level acts as a unique identifier for the lev
 
 # Basics ℹ️ 
 
-In a nutshell, click on the `Select Level` button and double click on a level to select it. Then press `Enter` or click on `INIT!` to start the game. You can click on the `Are you feeling lucky?` button to generate a random level on the go and play it. To learn more about other options, custom levels and more, read the following sections. 
+In a nutshell, click on the `Select Level` button and double click on a level to select it. Then press `Enter` or click on `INIT!` to start the game. Enter your name on the line edit (`Who art thou?`) to register your name for Leaderboard. Leaving it empty registers the name as `Blondie`. You can click on the `Are you feeling lucky?` button to generate a random level on the go and play it. To learn more about other options, custom levels and more, read the following sections. 
 
 ## Welcome Dialog 
 
