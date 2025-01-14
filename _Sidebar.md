@@ -1,4 +1,4 @@
-# [Home](https://github.com/flamboyantpenguin/wikilynx/wiki)
+# [:house: Home](https://github.com/flamboyantpenguin/wikilynx/wiki)
 
 # Game
 
