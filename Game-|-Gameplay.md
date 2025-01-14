@@ -21,12 +21,10 @@ When you open wikiLYNX, you will be greeted by this dialog. This dialog is the W
 
 ![WelcomeDialog](https://projects.dawn.org.in/wikilynx/.cfg/assets/WelcomeDialog.png)
 
+- `Who art thou?`: Enter your name here before every game session. This name will be used for leaderboard. The leaderboard as of wikiLYNX 1.5.6 is stored locally on the system
 - `Select Level`: Click here to open the level selector and double click on it to select it 
 - `INIT!`: Starts the game. Make sure you have selected a level of your choice before you do this 
 - `Are you feeling lucky?`: Click on this to random generate a level and play it instantly. Do note there is a small time lag for generation which is based on your network speed as well 
-- `News`: Learn latest news and updates about the game 
-- `Stats`: View Leaderboard
-- `About`: View game info, credits and license
 - `Refresh`: The button acts as a fail-safe refresh button to reload game data from disk
 
 ### GameSession
@@ -43,6 +41,13 @@ When you open wikiLYNX, you will be greeted by this dialog. This dialog is the W
 - `Edit Level`: Open the level editor to manage custom levels 
 - `View Logs`: Open the logs directory. Learn how logs are stored in the [Logs section](https://github.com/flamboyantpenguin/wikilynx/wiki/Game-%7C-Gameplay#manage-logs-)
 - `Clear Logs`: Clear all logs. This won't delete game data
+
+## Others
+
+- `News`: Learn latest news and updates about the game 
+- `Stats`: View Leaderboard
+- `Status Overview`: Click on the icon next to the status (Online, Offline etc) to view more info about game connectivity, version etc
+- `About`: View game info, credits and license
 
 # Gameplay Settings ⚙️ 
 
