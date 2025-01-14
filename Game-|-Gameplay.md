@@ -71,3 +71,7 @@ Each game session stored logs in a folder named `.wikilynx/logs/instanceYYYYMMDD
 To view this directory, click on `Show Logs` button. 
 
 # Settings File 📃 
+
+# About :information_source: 
+
+![AboutDialog](https://projects.dawn.org.in/wikilynx/.cfg/assets/AboutDialog.png)
