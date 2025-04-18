@@ -39,10 +39,12 @@ sudo apt install ./wikilynx_1.5.6-3_amd64.deb
 You can also install by adding DAWN APT Repository
 
 ```bash
-sudo sh -c "curl https://repo.dawn.org.in/.keys/dawn-pgp.public >> /usr/share/keyrings/dawn-pgp.public" 
-sudo sh -c "echo deb [signed-by=/usr/share/keyrings/dawn-pgp.public] https://repo.dawn.org.in/apt stable main > /etc/apt/sources.list.d/dawn.list" 
+sudo sh -c "curl https://repo.dawn.org.in/.keys/dawn-repo.gpg >> /usr/share/keyrings/dawn-repo.gpg" 
+sudo sh -c "echo deb [signed-by=/usr/share/keyrings/dawn-repo.gpg] https://repo.dawn.org.in/apt stable main > /etc/apt/sources.list.d/dawn.list" 
 sudo apt update && sudo apt install wikilynx
 ```
+
+Use `apt modernize-sources` to convert the source to the new `.sources` format
 
 #### Fedora (RPM)
 
